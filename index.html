@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Components</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+</head>
+  
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-success" href="#">Portfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-3">
+        <li class="nav-item"><a class="nav-link text-light" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#acc">Accomplishments</a></li>
+        <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+      Skills
+    </a>
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="#frontend">Frontend</a></li>
+      <li><a class="dropdown-item" href="#backend">Backend</a></li>
+      <li><a class="dropdown-item" href="#tools">Tools</a></li>
+    </ul>
+  </li>
+      </ul>
+      <button class="btn btn-success ms-3">Contact</button>
+    </div>
+  </div>
+</nav>
+
+<section class="text-center py-5">
+  <h1 class="display-4 fw-bold">My First Webpage</h1>
+  <p class="lead mx-auto w-75">I created my first webpage using HTML and CSS. It includes a navigation bar, skills, accomplishments, and a personal section. HTML structures the page, and CSS + Bootstrap make it stylish and responsive.</p>
+
+  <img src="./Screenshot 2025-11-20 175808.png" class="hero-img mb-4">
+
+  <div class="d-flex justify-content-center gap-3">
+    <button class="btn btn-primary btn-lg px-4 me-sm-3" type="button" data-bs-toggle="collapse" data-bs-target="#aboutMeSection"
+    aria-expanded="false" aria-controls="aboutMeSection"> <a href="./GAURANG RESUME/about-me.txt">
+  About Me </a>
+</button>
+    <a href="./GAURANG RESUME/index2.html" class="btn btn-outline-light btn-lg">My Resume</a>
+  </div>
+</section>
+
+<section class="container py-5">
+  <h2 class="section-title text-center">Why Hire Me?</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+    <div class="col">
+      <div class="feature">
+        <h4>I don’t give up until I solve it.</h4>
+        <p>I keep debugging and asking the right questions until the problem is fully solved.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="feature">
+        <h4>I learn fast and take initiative.</h4>
+        <p>I built this portfolio myself by experimenting and improving every day.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="feature">
+        <h4>I focus on true understanding.</h4>
+        <p>I don’t copy code — I understand how and why things work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container py-5" id="acc">
+  <h2 class="section-title text-center">My Accomplishments</h2>
+
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover text-center text-light">
+      <thead class="table-dark">
+        <tr><th>#</th><th>Achievement</th><th>Year</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>1</th><td>Gold Medal in Class 12th</td><td>2022</td></tr>
+        <tr><th>2</th><td>Joined 3 Technical Societies</td><td>2024</td></tr>
+        <tr><th>3</th><td>Volunteered in Tech + Cultural Events</td><td>2024–2025</td></tr>
+        <tr><th>4</th><td>Won IIT Delhi AIML Hackathon & 4th in Ideathon</td><td>2025</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="carouselExample" class="carousel slide mt-4">
+    <div class="carousel-inner">
+      <div class="carousel-item active"><img src="./Screenshot 2025-11-20 201653.png" class="d-block w-100"></div>
+      <div class="carousel-item"><img src="./Screenshot 2025-11-20 201712.png" class="d-block w-100"></div>
+      <div class="carousel-item"><img src="./Screenshot 2025-11-20 201828.png" class="d-block w-100"></div>
+      <div class="carousel-item"><img src="./Screenshot 2025-11-20 202626.png" class="d-block w-100"></div>
+      <div class="carousel-item"><img src="./Screenshot 2025-11-21 014902.png" class="d-block w-100"></div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+</body>
+
